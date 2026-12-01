@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-Hant">
+  <head>
+    <!-- 設定字元編碼為 UTF-8 -->
+    <meta charset="utf-8" />
+    <!-- 設定行動裝置與視窗縮放比例 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 設定網頁標題 -->
+    <title>p5.js + Three.js 3D 水上浮島場景</title>
+    <!-- 引入外部 CSS 樣式表 -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- 引入 p5.js 核心函式庫 -->
+    <script src="libraries/p5.min.js"></script>
+    <!-- 引入 Three.js r128 版本 CDN 以支援 3D 渲染 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  </head>
+  <body>
+    <!-- 引入負責建立 3D 物件與場景邏輯的 scene.js -->
+    <script src="scene.js"></script>
+    <!-- 引入負責 p5.js 生命週期與事件控制的主程式 sketch.js -->
+    <script src="sketch.js"></script>
+  </body>
+</html>
